@@ -1,0 +1,9 @@
+target/
+secrets/
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+Cargo.lock
+config/
